@@ -1,6 +1,6 @@
 {
 	"name": "obsidian-better-preview",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Reposition the Obsidian file explorer hover preview popover to the right of the panel so it no longer covers the explorer.",
 	"main": "main.js",
 	"scripts": {
