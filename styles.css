@@ -7,7 +7,7 @@
 	left: var(--bp-left) !important;
 	top: var(--bp-top) !important;
 	bottom: auto !important;
-	max-height: calc(100vh - 16px) !important;
+	max-height: min(50vh, calc(100vh - 16px)) !important;
 	overflow-y: auto !important;
 	overflow-x: hidden !important;
 }
@@ -15,5 +15,5 @@
 .hover-popover.bp-pinned .markdown-embed,
 .hover-popover.bp-pinned .markdown-embed-content,
 .hover-popover.bp-pinned .markdown-preview-view {
-	max-height: calc(100vh - 16px) !important;
+	max-height: min(50vh, calc(100vh - 16px)) !important;
 }
