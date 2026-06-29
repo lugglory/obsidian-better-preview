@@ -1,0 +1,26 @@
+{
+	"name": "obsidian-better-preview",
+	"version": "1.0.0",
+	"description": "Reposition the Obsidian file explorer hover preview popover to the right of the panel so it no longer covers the explorer.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production"
+	},
+	"keywords": [
+		"obsidian",
+		"plugin",
+		"hover",
+		"preview"
+	],
+	"author": "lugglory",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^20.11.0",
+		"builtin-modules": "^3.3.0",
+		"esbuild": "^0.20.2",
+		"obsidian": "latest",
+		"tslib": "^2.6.2",
+		"typescript": "^5.4.5"
+	}
+}
