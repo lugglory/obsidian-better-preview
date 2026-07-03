@@ -1,7 +1,7 @@
 {
 	"id": "better-preview",
 	"name": "Better Preview",
-	"version": "1.0.0",
+	"version": "1.0.2",
 	"minAppVersion": "1.4.0",
 	"description": "파일탐색기 호버 미리보기 팝오버가 파일탐색기를 가리지 않도록 패널 오른쪽으로 위치시킵니다.",
 	"author": "lugglory",
